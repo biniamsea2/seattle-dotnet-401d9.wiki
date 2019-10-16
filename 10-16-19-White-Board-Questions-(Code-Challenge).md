@@ -6,5 +6,5 @@ Keep code simple
 3) Algorithm: English description of how to solve the problem (explain this to a 201 student) either specific or vague.
 4) Pseudo Code (rough draft of your code, can use any language)
 5) Code
-6) Verification: use visuals to compare with code. Go step by step what your code does and using the visuals.
+6) Verification: use visuals to compare with code. Go step by step what your code does and using the visuals.  
 Big O save it till the end.
