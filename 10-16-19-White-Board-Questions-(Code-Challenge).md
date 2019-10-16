@@ -7,4 +7,5 @@ Keep code simple
 4) Pseudo Code (rough draft of your code, can use any language)
 5) Code
 6) Verification: use visuals to compare with code. Go step by step what your code does and using the visuals.  
-Big O save it till the end.
+Big O save it till the end.  
+Goals: 
