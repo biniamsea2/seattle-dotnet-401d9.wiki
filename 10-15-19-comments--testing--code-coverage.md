@@ -1,3 +1,6 @@
+review front row on 10/15/19 around the 1.15 min mark for walk through of unit testing.
+
+
 the purpose of the throw allows us to throw a personal error while still logging the actual error.
 If you hover over you can see the exception. For example if you hover over Convert.ToInt32 it will show the exceptions: formatexception and overflowException throw one of these into a catch.
 
