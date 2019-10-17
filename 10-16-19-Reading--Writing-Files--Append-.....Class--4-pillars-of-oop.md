@@ -18,7 +18,9 @@ File.WriteAllText(path, "hello"); changes all the context in the file to "hello"
 
 Append values: once done creating the method add it to the main method. AppendValues(filename)
 append doesnt start on a new line, to fix that you add an empty string to the beginning of the newLines array.
-static void AppendValues(string path)
+static void AppendValues(string path)  
+
+
 {
 string [] newLines = {"I", "hello", "bye"};   adding an array of lines
 File.AppendValues(path, newLines);
@@ -33,14 +35,28 @@ paste method codes that do the similar things here
 #endregion
 
 all files you open you should close them. Use a try, catch, finally. Inside the finally you'd put File.Close(); use using
+
 Creating files: 'using' allows you to close the file that was open.
 Static void CreateFile(string path)
 {
-using (StreamWriter stream = new StreamWriter(path)) creating a temporary object in between parenthesis. stream ould be anything photo, text, anything type of data.Stream = a flow of things  
+string [] lines = {"this", "comes", "from", "a", "stream"};
+using (StreamWriter stream = new StreamWriter(path)) creating a temporary object in between parenthesis. stream could be anything photo, text, anything type of data.Stream = a flow of things  
+foreach(string line in lines)
 {
+stream.WriteLine(lines);   you can put anything in the stream.write.
+}
 
 }
-}
 
 
+Class: is used to connect the computer domain to the problem domain. Meant to represent something you have in the real world. Class is how to build a car. And the instance is building a specific car.  
+An object is an instance of a class.
+human amanda = new human();
+Human is a class Amanda is an object. Human is just the concept. Not an int, string, array, etc..
+
+4 Pillars of OOP:
+- Abstraction
+- Encapsulation 
+- Inheritance 
+- Polymorphism
 
