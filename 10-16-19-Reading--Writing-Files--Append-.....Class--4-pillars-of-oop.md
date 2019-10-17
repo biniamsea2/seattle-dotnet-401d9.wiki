@@ -58,5 +58,5 @@ Human is a class Amanda is an object. Human is just the concept. Not an int, str
 - Abstraction
 - Encapsulation 
 - Inheritance 
-- Polymorphism
+- Polymorphism ***
 
